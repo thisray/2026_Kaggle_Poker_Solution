@@ -2,7 +2,7 @@
 
 ## Result and task
 
-Our team, **thisray**, placed provisionally **6th of 370**, with **0.92501 public / 0.92888 private** from `r10_ci.csv`. The task was to rank suspicious player pairs, predict a coordination family, and retrieve up to five hands supporting each alert. The metric combined **Pair AP (70%)**, **Evidence MAP@5 (20%)**, and **Behavior MAP (10%)**.
+Our team, **thisray**, finished **3rd of 367** on the [official final private leaderboard](https://www.kaggle.com/competitions/detect-suspicious-value-transfers-in-poker/leaderboard), as checked on 2026-12-06. During the competition, the provisional snapshot placed us **6th of 370**. The selected `r10_ci.csv` recorded **0.92501 public / 0.92888 private**. The changed rank reflects leaderboard finalization; it does not represent a new model run or a later resubmission. The task was to rank suspicious player pairs, predict a coordination family, and retrieve up to five hands supporting each alert. The metric combined **Pair AP (70%)**, **Evidence MAP@5 (20%)**, and **Behavior MAP (10%)**.
 
 We treated pair detection and evidence retrieval as related but separate problems. A coordinated relationship can contain many ordinary hands, while an unusual individual hand can still have a benign explanation. This separation became especially important because evidence retrieval was a meaningful part of the score rather than only an explanation layer.
 
