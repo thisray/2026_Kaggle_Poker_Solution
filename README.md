@@ -4,10 +4,11 @@ The revised `run_complete.py` connects the recovered Round11 ranker, 24-feature 
 
 ## Competition result
 
-| Item | Verified competition-time record |
+| Item | Verified result and provenance |
 | --- | --- |
 | Team | `thisray` |
-| Provisional private rank | 6th of 370, score `0.92888` |
+| **Final official private rank** (checked 2026-12-06) | **3rd of 367**, score `0.92888`; [Kaggle final leaderboard](https://www.kaggle.com/competitions/detect-suspicious-value-transfers-in-poker/leaderboard) |
+| Competition-time provisional private rank (historical snapshot) | 6th of 370, score `0.92888` |
 | Public score | `0.92501` |
 | Displayed result | `r10_ci.csv`, submission `56374362` |
 | Second automatically selected entry | `r32_r30_dtgb15.csv`, submission `56406417`; public `0.92456`, private `0.92738` |
