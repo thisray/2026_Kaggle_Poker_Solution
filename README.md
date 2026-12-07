@@ -1,7 +1,5 @@
 # Detect Suspicious Value Transfers in Poker — Solution
 
-The revised `run_complete.py` connects the recovered Round11 ranker, 24-feature TabICLv2 evidence view, 64+5 risk manifest, and family-specific r32 zoo patches. All 69 risk members have source mappings. Several original shell configurations were not preserved and are identified as reconstructed in the mapping. A fresh eight-file run was started and stopped during policy inference to prioritize the publication deliverables; the revised path has **not completed** end to end.
-
 ## Competition result
 
 | Item | Verified result and provenance |
@@ -12,6 +10,8 @@ The revised `run_complete.py` connects the recovered Round11 ranker, 24-feature 
 | Public score | `0.92501` |
 | Displayed result | `r10_ci.csv`, submission `56374362` |
 | Second automatically selected entry | `r32_r30_dtgb15.csv`, submission `56406417`; public `0.92456`, private `0.92738` |
+
+The revised `run_complete.py` connects the recovered Round11 ranker, 24-feature TabICLv2 evidence view, 64+5 risk manifest, and family-specific r32 zoo patches. All 69 risk members have source mappings. Several original shell configurations were not preserved and are identified as reconstructed in the mapping. A fresh eight-file run was started and stopped during policy inference to prioritize the publication deliverables; the revised path has **not completed** end to end.
 
 The original selected CSV hashes are `437da364b0975a1b6ed6c54cb48c0d3db73c82b9fb630fe8b703dbdfcf75506c` (r10) and `97478ea2553168a6f3fe0209d898996a2bba1e70b9f871e3eb36eca7cd4a4e5a` (r32). Fresh retraining does not need to match these bytes.
 
